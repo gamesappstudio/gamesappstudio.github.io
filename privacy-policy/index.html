@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy – Games App Studio</title>
+<meta name="description" content="Privacy Policy for all games and apps by Games App Studio.">
+<style>
+  :root { --bg:#f6f4ef; --card:#fff; --ink:#1f2328; --muted:#5f6670; --accent:#0f6b4f; --line:#e4e0d6; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#111614; --card:#1a201d; --ink:#e8ece9; --muted:#9aa5a0; --accent:#4cc79a; --line:#2a322e; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink);
+    font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans", "Noto Sans Devanagari", "Noto Sans Arabic", "PingFang SC", "Hiragino Sans", "Malgun Gothic", sans-serif; }
+  header { position:sticky; top:0; z-index:2; background:var(--card); border-bottom:1px solid var(--line); }
+  .bar { max-width:820px; margin:0 auto; padding:12px 20px; display:flex; align-items:center; gap:12px; justify-content:space-between; }
+  .brand { display:flex; align-items:center; gap:10px; font-weight:650; }
+  .brand .logo { font-size:26px; line-height:1; }
+  select { font:inherit; font-size:15px; padding:6px 10px; border-radius:8px; border:1px solid var(--line); background:var(--bg); color:var(--ink); }
+  main { max-width:820px; margin:24px auto 48px; padding:0 20px; }
+  article { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:28px 28px 20px; }
+  h1 { margin:0 0 4px; font-size:28px; line-height:1.25; }
+  .updated { color:var(--muted); margin:0 0 20px; font-size:14px; }
+  h2 { font-size:19px; margin:28px 0 8px; color:var(--accent); }
+  ul { padding-inline-start:22px; margin:8px 0; }
+  li { margin:4px 0; }
+  a { color:var(--accent); }
+  .contact { font-size:17px; font-weight:600; }
+  .note { color:var(--muted); font-size:13px; margin-top:28px; border-top:1px solid var(--line); padding-top:14px; }
+  footer { text-align:center; color:var(--muted); font-size:13px; padding-bottom:32px; }
+  @media (max-width:560px) { article { padding:20px 18px 14px; } h1 { font-size:23px; } }
+</style>
+</head>
+<body>
+<header>
+  <div class="bar">
+    <div class="brand"><span class="logo">🎮</span><span>Games App Studio</span></div>
+    <label><span class="sr" id="langLabel" hidden>Language</span>
+      <select id="lang" aria-labelledby="langLabel"></select>
+    </label>
+  </div>
+</header>
+<main>
+  <article id="doc"><noscript>Please enable JavaScript to read this policy.</noscript></article>
+</main>
+<footer>© Games App Studio</footer>
+<script src="i18n-1.js"></script>
+<script src="i18n-2.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
